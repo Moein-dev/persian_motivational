@@ -1,0 +1,22 @@
+{
+  "name": "جملات انگیزشی",
+  "description": "persian motivational",
+  "version": "1.0.0",
+  "permissions": ["activeTab", "alarms"],
+  "content_security_policy": {
+    "extension_pages": "script-src 'self' 'wasm-unsafe-eval'; object-src 'self';"
+  },
+  "action": {
+    "default_popup": "index.html",
+    "default_icon": "icons/Icon-192.png"
+  },
+  "options_ui": {
+    "page": "index.html#options",
+    "open_in_tab": true
+  },
+  "manifest_version": 3,
+  "icons": {
+    "192": "icons/Icon-192.png",
+    "512": "icons/Icon-512.png"
+  }
+}
